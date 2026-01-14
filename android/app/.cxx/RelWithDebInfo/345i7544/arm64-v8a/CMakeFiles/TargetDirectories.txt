@@ -1,0 +1,2 @@
+C:/eProject (1)/eProject/babyshophub/android/app/.cxx/RelWithDebInfo/345i7544/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/eProject (1)/eProject/babyshophub/android/app/.cxx/RelWithDebInfo/345i7544/arm64-v8a/CMakeFiles/rebuild_cache.dir
